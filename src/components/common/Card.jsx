@@ -3,7 +3,7 @@ const Card = ({ title, subtitle, image, children, onClick }) => {
     <div
       className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-hub-panel/70 transition hover:border-hub-primary/60"
       onClick={onClick}
-      role={onClick ? 'button' : undefined}
+      role={onClick ? "button" : undefined}
     >
       {image && (
         <img
@@ -20,7 +20,7 @@ const Card = ({ title, subtitle, image, children, onClick }) => {
         {children}
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default Card
+export default Card;

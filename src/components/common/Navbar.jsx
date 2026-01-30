@@ -1,14 +1,20 @@
-import { NavLink } from 'react-router-dom'
-import { FaFilm, FaHome, FaListUl, FaSearch, FaChartLine } from 'react-icons/fa'
+import { NavLink } from "react-router-dom";
+import {
+  FaFilm,
+  FaHome,
+  FaListUl,
+  FaSearch,
+  FaChartLine,
+} from "react-icons/fa";
 
 const navItems = [
-  { to: '/', label: 'Home', icon: FaHome },
-  { to: '/anime', label: 'Anime', icon: FaFilm },
-  { to: '/movies', label: 'Movies', icon: FaFilm },
-  { to: '/watchlist', label: 'Watchlist', icon: FaListUl },
-  { to: '/dashboard', label: 'Dashboard', icon: FaChartLine },
-  { to: '/search', label: 'Search', icon: FaSearch }
-]
+  { to: "/", label: "Home", icon: FaHome },
+  { to: "/anime", label: "Anime", icon: FaFilm },
+  { to: "/movies", label: "Movies", icon: FaFilm },
+  { to: "/watchlist", label: "Watchlist", icon: FaListUl },
+  { to: "/dashboard", label: "Dashboard", icon: FaChartLine },
+  { to: "/search", label: "Search", icon: FaSearch },
+];
 
 const Navbar = () => {
   return (
@@ -30,7 +36,9 @@ const Navbar = () => {
               to={to}
               className={({ isActive }) =>
                 `flex items-center gap-2 rounded-xl px-3 py-2 text-sm transition ${
-                  isActive ? 'bg-hub-primary text-white' : 'text-white/70 hover:text-white'
+                  isActive
+                    ? "bg-hub-primary text-white"
+                    : "text-white/70 hover:text-white"
                 }`
               }
             >
@@ -42,7 +50,7 @@ const Navbar = () => {
         <div className="md:hidden text-xs text-white/70">Menu in progress</div>
       </div>
     </header>
-  )
-}
+  );
+};
 
-export default Navbar
+export default Navbar;

@@ -6,7 +6,7 @@ const Footer = () => {
         <p>Powered by Jikan & TMDB.</p>
       </div>
     </footer>
-  )
-}
+  );
+};
 
-export default Footer
+export default Footer;
