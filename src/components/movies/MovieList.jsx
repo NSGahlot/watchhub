@@ -1,4 +1,4 @@
-import MovieCard from './MovieCard'
+import MovieCard from "./MovieCard";
 
 const MovieList = ({ items = [] }) => {
   return (
@@ -7,7 +7,7 @@ const MovieList = ({ items = [] }) => {
         <MovieCard key={movie.id} movie={movie} />
       ))}
     </div>
-  )
-}
+  );
+};
 
-export default MovieList
+export default MovieList;
