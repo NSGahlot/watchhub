@@ -1,9 +1,13 @@
-import { useDispatch } from 'react-redux'
-import { removeFromWatchlist, updateProgress, updateStatus } from '../../features/watchlist/watchlistSlice'
-import { WATCH_STATUSES } from '../../utils/constants'
+import { useDispatch } from "react-redux";
+import {
+  removeFromWatchlist,
+  updateProgress,
+  updateStatus,
+} from "../../features/watchlist/watchlistSlice";
+import { WATCH_STATUSES } from "../../utils/constants";
 
 const WatchlistItem = ({ item }) => {
-  const dispatch = useDispatch()
+  const dispatch = useDispatch();
 
   return (
     <div className="card-panel flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
@@ -15,7 +19,9 @@ const WatchlistItem = ({ item }) => {
         <select
           className="rounded-lg border border-white/10 bg-hub-bg px-2 py-1"
           value={item.status}
-          onChange={(event) => dispatch(updateStatus({ id: item.id, status: event.target.value }))}
+          onChange={(event) =>
+            dispatch(updateStatus({ id: item.id, status: event.target.value }))
+          }
         >
           <option value={WATCH_STATUSES.WANT}>Want to Watch</option>
           <option value={WATCH_STATUSES.WATCHING}>Watching</option>
@@ -27,7 +33,12 @@ const WatchlistItem = ({ item }) => {
           className="w-20 rounded-lg border border-white/10 bg-hub-bg px-2 py-1"
           value={item.progress}
           onChange={(event) =>
-            dispatch(updateProgress({ id: item.id, progress: Number(event.target.value) }))
+            dispatch(
+              updateProgress({
+                id: item.id,
+                progress: Number(event.target.value),
+              }),
+            )
           }
         />
         <button
@@ -38,7 +49,7 @@ const WatchlistItem = ({ item }) => {
         </button>
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default WatchlistItem
+export default WatchlistItem;
