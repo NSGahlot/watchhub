@@ -1,4 +1,4 @@
-import AnimeCard from './AnimeCard'
+import AnimeCard from "./AnimeCard";
 
 const AnimeList = ({ items = [] }) => {
   return (
@@ -7,7 +7,7 @@ const AnimeList = ({ items = [] }) => {
         <AnimeCard key={anime.mal_id} anime={anime} />
       ))}
     </div>
-  )
-}
+  );
+};
 
-export default AnimeList
+export default AnimeList;
